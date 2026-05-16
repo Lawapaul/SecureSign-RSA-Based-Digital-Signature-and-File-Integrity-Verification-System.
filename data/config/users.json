@@ -1,0 +1,7 @@
+{
+    "admin": "admin_public.pem",
+    "usera": "usera_public.pem",
+    "userb": "userb_public.pem",
+    "user1": "user1_public.pem",
+    "user2": "user2_public.pem"
+}

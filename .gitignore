@@ -1,0 +1,13 @@
+__pycache__/
+.cursor/
+cryptovenv/
+*.pyc
+
+# Runtime application data
+data/keys/
+data/logs/
+data/signatures/
+data/uploads/
+
+# Local OS files
+.DS_Store
